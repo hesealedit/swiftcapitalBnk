@@ -213,7 +213,7 @@ module.exports.suspendUser = async (req, res) => {
     const status = user.isSuspended ? 'suspended' : 'reactivated';
 
     await resend.emails.send({
-      from: 'support@swiftcaptial.com',
+      from: 'support@signalsmine.org',
       to: user.email,
       subject: `Account ${status.charAt(0).toUpperCase() + status.slice(1)}`,
       html: `
